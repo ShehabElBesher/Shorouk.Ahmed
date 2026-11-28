@@ -1,0 +1,13 @@
+# Local design & verification workspaces
+.taste-skill/
+.impeccable/
+PRODUCT.md
+DESIGN.md
+previews/
+*.log
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
